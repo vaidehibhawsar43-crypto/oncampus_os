@@ -1,0 +1,17 @@
+CALCULUS & LINEAR ALGEBRA FORMULA SHEET (DEMO SAMPLE)
+Course: MA201 | CampusOS Demo Resource
+
+1. Derivatives:
+   d/dx (x^n) = n * x^(n-1)
+   d/dx (e^x) = e^x
+   d/dx (ln x) = 1/x
+   Product Rule: (fg)' = f'g + fg'
+
+2. Integration by Parts:
+   ∫ u dv = u*v - ∫ v du
+
+3. Linear Algebra:
+   Eigenvalue Equation: A*v = lambda*v
+   Characteristic Polynomial: det(A - lambda*I) = 0
+   Trace(A) = sum of eigenvalues
+   det(A) = product of eigenvalues

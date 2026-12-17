@@ -1,0 +1,20 @@
+DIGITAL LOGIC & SYSTEMS LAB MANUAL (DEMO SAMPLE)
+Experiment 01: Verification of Logic Gates & Half Adder
+Course: EC204 | CampusOS Demo Resource
+
+Objective:
+To verify the truth tables of basic logic gates (AND, OR, NOT, NAND, NOR, XOR)
+and implement a Half Adder circuit.
+
+Half Adder Equations:
+- Sum (S) = A XOR B
+- Carry (C) = A AND B
+
+Truth Table:
+A | B | Sum | Carry
+0 | 0 |  0  |   0
+0 | 1 |  1  |   0
+1 | 0 |  1  |   0
+1 | 1 |  0  |   1
+
+Note: This is a sample demonstration file bundled with CampusOS.

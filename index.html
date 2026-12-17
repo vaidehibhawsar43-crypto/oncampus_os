@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusOS — Your Digital College Life</title>
+  <meta name="description" content="CampusOS is a modern college productivity and student management workspace for notes, tasks, attendance, timetable, focus sessions, and campus life." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- =========================================================
+       VIEW 1: PUBLIC LANDING PAGE
+       ========================================================= -->
+  <div id="landing-view" class="view-root">
+    <!-- Subtle floating ambient shapes -->
+    <div class="ambient-bg" aria-hidden="true">
+      <span class="ambient-orb orb-1"></span>
+      <span class="ambient-orb orb-2"></span>
+    </div>
+
+    <!-- Landing Navbar -->
+    <header class="landing-nav-wrap">
+      <nav class="landing-nav container" aria-label="Primary Navigation">
+        <a href="#top" class="brand-lockup" data-action="go-landing">
+          <img src="assets/logo.svg" alt="CampusOS logo" class="brand-logo" width="34" height="34" />
+          <span class="brand-text">CampusOS</span>
+        </a>
+
+        <div class="landing-nav-links" id="landing-nav-links">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <div class="landing-nav-actions">
+          <button type="button" class="icon-btn theme-toggle-btn" aria-label="Toggle color theme" title="Toggle light/dark mode">
+            <i data-lucide="moon" class="icon-moon"></i>
+            <i data-lucide="sun" class="icon-sun"></i>
+          </button>
+          <button type="button" class="btn btn-ghost hide-xs" data-auth-mode="login">Login</button>
+          <button type="button" class="btn btn-primary" data-auth-mode="signup">Get Started</button>
+          <button type="button" class="icon-btn mobile-nav-toggle" id="landing-menu-btn" aria-label="Open menu" aria-expanded="false">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section (Split Layout) -->
+      <section class="hero-section container">
+        <div class="hero-copy reveal">
+          <div class="hero-pill">
+            <span class="pill-dot"></span>
+            <span>Your Digital College Life · Interactive Demo</span>
+          </div>
+          <h1 class="hero-title">Your College Life, Finally Organized.</h1>
+          <p class="hero-subtitle">
+            Everything you need to manage your academic life, stay productive, and achieve more — all in one workspace.
+          </p>
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg" data-auth-mode="signup">
+              <span>Get Started</span>
+              <i data-lucide="arrow-right"></i>
+            </button>
+            <a href="#features" class="btn btn-secondary btn-lg">
+              <span>Explore Features</span>
+            </a>
+          </div>
+          <div class="hero-trust-row">
+            <button type="button" class="demo-inline-link" id="hero-demo-btn">
+              <i data-lucide="sparkles"></i>
+              <span>Or launch instant demo as Alex Rivera (demo@campusos.com)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-frame photo-fallback">
+            <img
+              src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1400&q=85"
+              alt="Clean wooden study desk with laptop, open notebook, pen, and coffee mug"
+              class="hero-photo"
+              loading="eager"
+            />
+            <div class="hero-photo-overlay"></div>
+
+            <!-- Floating UI Preview Cards -->
+            <div class="hero-float-card float-top">
+              <div class="float-icon purple"><i data-lucide="check-circle-2"></i></div>
+              <div>
+                <div class="float-title">Attendance Safe</div>
+                <div class="float-meta">86% overall · Above 75% target</div>
+              </div>
+            </div>
+
+            <div class="hero-float-card float-bottom">
+              <div class="float-icon green"><i data-lucide="clock"></i></div>
+              <div>
+                <div class="float-title">Deep Focus Session</div>
+                <div class="float-meta">25:00 Pomodoro · CS301 Notes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Overview -->
+      <section id="features" class="section container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Everything In One Place</span>
+          <h2 class="section-title">Designed for the rhythm of a semester.</h2>
+          <p class="section-desc">
+            Replace scattered tabs, messy folders, and forgotten deadlines with one calm, fast academic operating system.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card reveal">
+            <div class="bento-icon soft-purple"><i data-lucide="file-text"></i></div>
+            <h3>Notion-Style Notes</h3>
+            <p>Organize lecture notes by subject and folder with headings, checklists, highlights, and instant auto-save.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon soft-green"><i data-lucide="kanban"></i></div>
+            <h3>Kanban Tasks &amp; Deadlines</h3>
+            <p>Drag assignments across To Do, In Progress, and Completed with priority tags and due date alerts.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon soft-amber"><i data-lucide="shield-check"></i></div>
+            <h3>75% Attendance Guard</h3>
+            <p>Track present and absent classes per course with real-time warnings and a built-in bunk/recovery calculator.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon soft-blue"><i data-lucide="calendar-days"></i></div>
+            <h3>Timetable &amp; Exam Calendar</h3>
+            <p>See Monday-to-Saturday lecture slots alongside monthly assignment deadlines, exam dates, and club events.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon soft-purple"><i data-lucide="timer"></i></div>
+            <h3>Distraction-Free Focus Room</h3>
+            <p>Run 25/5/15 Pomodoro intervals, track daily study goals, and log your weekly focus hours automatically.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon soft-green"><i data-lucide="library"></i></div>
+            <h3>Resources &amp; Campus Clubs</h3>
+            <p>Browse revision sheets, lab manuals, and previous papers, and register for sample hackathons and workshops.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- How CampusOS Works + Campus Photography -->
+      <section id="about" class="section container">
+        <div class="how-grid">
+          <div class="how-copy reveal">
+            <span class="section-eyebrow">How CampusOS Works</span>
+            <h2 class="section-title">From syllabus chaos to weekly clarity in three steps.</h2>
+
+            <div class="steps-list">
+              <div class="step-item">
+                <div class="step-num">01</div>
+                <div>
+                  <h4>Set up your semester subjects</h4>
+                  <p>Add your courses, timetable slots, and initial class counts once — everything links together automatically.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-num">02</div>
+                <div>
+                  <h4>Capture notes, tasks &amp; attendance daily</h4>
+                  <p>Write structured lecture notes, drag tasks on your board, and log attendance in a single click after class.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-num">03</div>
+                <div>
+                  <h4>Protect focus &amp; stay above 75%</h4>
+                  <p>Enter the Focus Room before exams, check your attendance calculator, and never miss a club deadline.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="how-collage reveal">
+            <div class="collage-card photo-fallback tall">
+              <img
+                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80"
+                alt="College students collaborating around a laptop during a group project"
+                loading="lazy"
+              />
+              <span class="photo-caption">Collaborative Study</span>
+            </div>
+            <div class="collage-stack">
+              <div class="collage-card photo-fallback">
+                <img
+                  src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80"
+                  alt="University campus architecture and students walking"
+                  loading="lazy"
+                />
+                <span class="photo-caption">Campus Life</span>
+              </div>
+              <div class="collage-card photo-fallback">
+                <img
+                  src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=900&q=80"
+                  alt="University lecture hall prepared for class"
+                  loading="lazy"
+                />
+                <span class="photo-caption">Lectures &amp; Labs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Student Productivity Statistics (Illustrative Demo Figures) -->
+      <section class="section container">
+        <div class="stats-banner reveal">
+          <div class="stats-banner-head">
+            <div>
+              <span class="section-eyebrow">Illustrative Demo Figures</span>
+              <h2 class="section-title">Built around what students actually track.</h2>
+            </div>
+            <span class="demo-disclosure-badge">
+              <i data-lucide="info"></i>
+              Sample illustrative metrics (demo only)
+            </span>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-tile">
+              <div class="stat-value">12+</div>
+              <div class="stat-label">Integrated academic modules in one workspace</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-value">75%</div>
+              <div class="stat-label">Automated attendance safety threshold alerts</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-value">25m</div>
+              <div class="stat-label">Structured Pomodoro deep-focus cycles</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-value">100%</div>
+              <div class="stat-label">Browser-local persistence via LocalStorage</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Feature Showcase -->
+      <section class="section container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Interactive Preview</span>
+          <h2 class="section-title">Explore the workspace before signing in.</h2>
+        </div>
+
+        <div class="showcase-shell reveal">
+          <div class="showcase-tabs" role="tablist" aria-label="CampusOS workspace previews">
+            <button type="button" class="showcase-tab active" data-showcase="notes" role="tab" aria-selected="true">
+              <i data-lucide="file-text"></i> Notes Editor
+            </button>
+            <button type="button" class="showcase-tab" data-showcase="tasks" role="tab" aria-selected="false">
+              <i data-lucide="kanban"></i> Kanban Board
+            </button>
+            <button type="button" class="showcase-tab" data-showcase="attendance" role="tab" aria-selected="false">
+              <i data-lucide="check-square"></i> Attendance Guard
+            </button>
+            <button type="button" class="showcase-tab" data-showcase="focus" role="tab" aria-selected="false">
+              <i data-lucide="timer"></i> Focus Room
+            </button>
+          </div>
+
+          <div class="showcase-stage" id="showcase-stage">
+            <!-- Dynamically updated by script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Sample Testimonials -->
+      <section class="section container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Sample Student Stories · Demo Content</span>
+          <h2 class="section-title">How a unified workspace feels.</h2>
+          <p class="section-desc">Illustrative sample testimonials demonstrating student workflows across engineering, design, and sciences.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <span class="sample-pill">Sample Demo Review</span>
+            <p class="testimonial-quote">
+              “Having my DSA notes, lab deadlines, and 75% attendance calculator on one clean dashboard saved me from scrambling before mid-sems.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AR</div>
+              <div>
+                <div class="author-name">Alex Rivera</div>
+                <div class="author-meta">B.Tech Computer Science · Sem 5 (Demo)</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="sample-pill">Sample Demo Review</span>
+            <p class="testimonial-quote">
+              “The Focus Room Pomodoro timer paired with subject checklists actually gets me through late-night problem sets without opening ten distractions.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar green">PS</div>
+              <div>
+                <div class="author-name">Priya Sharma</div>
+                <div class="author-meta">B.Sc. Data Science · Sem 3 (Demo)</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="sample-pill">Sample Demo Review</span>
+            <p class="testimonial-quote">
+              “I love that CampusOS feels calm like Notion and snappy like Linear. Dark mode at 11 PM in the library is effortless on the eyes.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar amber">DK</div>
+              <div>
+                <div class="author-name">Daniel Kim</div>
+                <div class="author-meta">B.Des Interaction Design · Sem 6 (Demo)</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact & Final CTA -->
+      <section id="contact" class="section container">
+        <div class="contact-cta-grid">
+          <div class="final-cta-card reveal">
+            <span class="section-eyebrow light">Ready to try CampusOS?</span>
+            <h2>Start organizing your semester in 10 seconds.</h2>
+            <p>Sign in with the one-click demo student account or create your own local profile to explore every module.</p>
+            <div class="hero-ctas">
+              <button type="button" class="btn btn-white btn-lg" id="cta-try-demo">
+                <i data-lucide="sparkles"></i>
+                <span>Launch Demo Workspace</span>
+              </button>
+              <button type="button" class="btn btn-outline-white btn-lg" data-auth-mode="signup">
+                <span>Create Account</span>
+              </button>
+            </div>
+          </div>
+
+          <form class="contact-card reveal" id="landing-contact-form" novalidate>
+            <h3>Get in Touch</h3>
+            <p class="muted-text">Have feedback or campus club inquiries? Send a demo message below.</p>
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" placeholder="e.g., Maya Patel" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">College Email</label>
+              <input type="email" id="contact-email" placeholder="maya@university.edu" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="3" placeholder="Tell us about your campus workflow..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i data-lucide="send"></i>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Landing Footer -->
+    <footer class="landing-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand-lockup">
+            <img src="assets/logo.svg" alt="CampusOS logo" class="brand-logo" width="30" height="30" />
+            <span class="brand-text">CampusOS</span>
+          </a>
+          <p class="muted-text">Your Digital College Life. Frontend demonstration product using browser LocalStorage.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#about">How It Works</a>
+          <a href="#contact">Contact</a>
+          <button type="button" class="text-link" data-auth-mode="login">Login</button>
+        </div>
+        <div class="footer-meta">
+          <span>© 2026 CampusOS · Demo Student Workspace</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       VIEW 2: AUTHENTICATION (LOGIN & SIGNUP)
+       ========================================================= -->
+  <div id="auth-view" class="view-root hidden">
+    <div class="auth-layout">
+      <!-- Realistic Study Background Panel -->
+      <aside class="auth-visual photo-fallback">
+        <img
+          src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80"
+          alt="Stacked university textbooks in a quiet study space"
+          class="auth-bg-img"
+        />
+        <div class="auth-visual-overlay"></div>
+        <div class="auth-visual-content">
+          <a href="#landing" class="brand-lockup light" data-action="go-landing">
+            <img src="assets/logo.svg" alt="CampusOS logo" class="brand-logo" width="34" height="34" />
+            <span class="brand-text">CampusOS</span>
+          </a>
+          <div class="auth-quote-box">
+            <span class="hero-pill light"><span class="pill-dot"></span> Your Digital College Life</span>
+            <h2>A calmer way to navigate lectures, labs, and deadlines.</h2>
+            <p>Everything saves locally in your browser so you can test notes, Kanban tasks, attendance math, and Pomodoro focus sessions right away.</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Auth Form Panel -->
+      <main class="auth-panel">
+        <div class="auth-topbar">
+          <button type="button" class="btn btn-ghost btn-sm" data-action="go-landing">
+            <i data-lucide="arrow-left"></i>
+            <span>Back to Home</span>
+          </button>
+          <button type="button" class="icon-btn theme-toggle-btn" aria-label="Toggle theme">
+            <i data-lucide="moon" class="icon-moon"></i>
+            <i data-lucide="sun" class="icon-sun"></i>
+          </button>
+        </div>
+
+        <div class="auth-card animate-slide-up">
+          <!-- Login Form -->
+          <form id="login-form" class="auth-form" novalidate>
+            <div class="auth-brand-head">
+              <img src="assets/logo.svg" alt="CampusOS logo" width="38" height="38" />
+              <div>
+                <h1>Welcome back</h1>
+                <p class="muted-text">Sign in to your CampusOS workspace</p>
+              </div>
+            </div>
+
+            <div class="demo-notice">
+              <i data-lucide="shield-alert"></i>
+              <span>Frontend-only demo authentication. Do not enter real production passwords.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input type="email" id="login-email" autocomplete="email" placeholder="demo@campusos.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <div class="input-with-action">
+                <input type="password" id="login-password" autocomplete="current-password" placeholder="Enter your password" required />
+                <button type="button" class="input-eye-btn" data-toggle-pw="login-password" aria-label="Show password">
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="auth-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="login-remember" checked />
+                <span>Remember me</span>
+              </label>
+              <button type="button" class="text-link" id="forgot-pw-btn">Forgot password?</button>
+            </div>
+
+            <div class="form-error hidden" id="login-error" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg">
+              <span>Login to Dashboard</span>
+              <i data-lucide="log-in"></i>
+            </button>
+
+            <div class="demo-account-box">
+              <div class="demo-creds">
+                <strong>Demo Account:</strong> <code>demo@campusos.com</code> · <code>Campus@123</code>
+              </div>
+              <button type="button" class="btn btn-soft btn-sm" id="try-demo-btn">
+                <i data-lucide="sparkles"></i>
+                <span>Try Demo Account</span>
+              </button>
+            </div>
+
+            <p class="auth-switch">
+              New to CampusOS?
+              <button type="button" class="text-link strong" data-auth-mode="signup">Create account</button>
+            </p>
+          </form>
+
+          <!-- Signup Form -->
+          <form id="signup-form" class="auth-form hidden" novalidate>
+            <div class="auth-brand-head">
+              <img src="assets/logo.svg" alt="CampusOS logo" width="38" height="38" />
+              <div>
+                <h1>Create your account</h1>
+                <p class="muted-text">Set up your student demo workspace</p>
+              </div>
+            </div>
+
+            <div class="demo-notice">
+              <i data-lucide="info"></i>
+              <span>Demo mode stores profile &amp; workspace data locally in your browser.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="signup-name">Full Name</label>
+              <input type="text" id="signup-name" placeholder="e.g., Jordan Lee" required />
+            </div>
+
+            <div class="form-group">
+              <label for="signup-email">College Email</label>
+              <input type="email" id="signup-email" placeholder="jordan@college.edu" required />
+            </div>
+
+            <div class="form-group">
+              <label for="signup-password">Password</label>
+              <div class="input-with-action">
+                <input type="password" id="signup-password" placeholder="At least 6 characters" required />
+                <button type="button" class="input-eye-btn" data-toggle-pw="signup-password" aria-label="Show password">
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="signup-confirm">Confirm Password</label>
+              <div class="input-with-action">
+                <input type="password" id="signup-confirm" placeholder="Re-enter password" required />
+                <button type="button" class="input-eye-btn" data-toggle-pw="signup-confirm" aria-label="Show password">
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-error hidden" id="signup-error" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg">
+              <span>Create Account</span>
+              <i data-lucide="arrow-right"></i>
+            </button>
+
+            <p class="auth-switch">
+              Already have an account?
+              <button type="button" class="text-link strong" data-auth-mode="login">Back to login</button>
+            </p>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 3: MAIN STUDENT DASHBOARD & WORKSPACE APP
+       ========================================================= -->
+  <div id="app-view" class="view-root hidden">
+    <div class="app-shell">
+      <div class="sidebar-backdrop hidden" id="sidebar-backdrop"></div>
+
+      <!-- Collapsible Sidebar -->
+      <aside class="sidebar" id="app-sidebar" aria-label="Main Sidebar">
+        <div class="sidebar-header">
+          <button type="button" class="brand-lockup" data-nav="dashboard">
+            <img src="assets/logo.svg" alt="CampusOS logo" class="brand-logo" width="30" height="30" />
+            <span class="brand-text">CampusOS</span>
+          </button>
+          <button type="button" class="icon-btn sidebar-collapse-btn" id="sidebar-collapse-btn" aria-label="Collapse sidebar" title="Collapse sidebar">
+            <i data-lucide="panel-left-close"></i>
+          </button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebar-nav">
+          <div class="nav-group-label">Overview</div>
+          <button type="button" class="sidebar-item active" data-nav="dashboard">
+            <i data-lucide="layout-dashboard"></i><span>Dashboard</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="workspace">
+            <i data-lucide="compass"></i><span>My Workspace</span>
+          </button>
+
+          <div class="nav-group-label">Academics</div>
+          <button type="button" class="sidebar-item" data-nav="notes">
+            <i data-lucide="file-text"></i><span>My Notes</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="subjects">
+            <i data-lucide="book-open"></i><span>Subjects</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="tasks">
+            <i data-lucide="check-square"></i><span>Tasks &amp; Assignments</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="timetable">
+            <i data-lucide="clock"></i><span>Timetable</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="calendar">
+            <i data-lucide="calendar-days"></i><span>Calendar</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="attendance">
+            <i data-lucide="pie-chart"></i><span>Attendance</span>
+          </button>
+
+          <div class="nav-group-label">Campus &amp; Focus</div>
+          <button type="button" class="sidebar-item" data-nav="resources">
+            <i data-lucide="library"></i><span>Resources Library</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="events">
+            <i data-lucide="sparkles"></i><span>Events &amp; Clubs</span>
+          </button>
+          <button type="button" class="sidebar-item" data-nav="focus">
+            <i data-lucide="timer"></i><span>Focus Room</span>
+          </button>
+
+          <div class="nav-group-label">Account</div>
+          <button type="button" class="sidebar-item" data-nav="settings">
+            <i data-lucide="settings"></i><span>Settings</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button type="button" class="sidebar-user-chip" data-nav="settings">
+            <span class="avatar-circle sm" id="sidebar-avatar">AR</span>
+            <span class="sidebar-user-meta">
+              <strong id="sidebar-user-name">Alex Rivera</strong>
+              <small id="sidebar-user-course">B.Tech CS · Sem 5</small>
+            </span>
+          </button>
+          <button type="button" class="sidebar-item logout-item" id="logout-btn">
+            <i data-lucide="log-out"></i><span>Logout</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Workspace Main Column -->
+      <div class="app-main-wrap">
+        <!-- Topbar -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" class="icon-btn mobile-sidebar-btn" id="mobile-sidebar-btn" aria-label="Open navigation">
+              <i data-lucide="menu"></i>
+            </button>
+            <div class="topbar-greeting">
+              <div class="topbar-greeting-title" id="topbar-greeting-text">Good morning, Student!</div>
+              <div class="topbar-date" id="topbar-date-text">Tuesday, December 15, 2026</div>
+            </div>
+          </div>
+
+          <div class="topbar-center">
+            <div class="global-search-wrap" id="global-search-wrap">
+              <i data-lucide="search"></i>
+              <input type="search" id="global-search-input" placeholder="Search notes, tasks, subjects, resources..." aria-label="Global search" autocomplete="off" />
+              <div class="search-results-dropdown hidden" id="global-search-results"></div>
+            </div>
+          </div>
+
+          <div class="topbar-right">
+            <div class="dropdown-wrap">
+              <button type="button" class="btn btn-primary btn-sm" id="quick-add-btn">
+                <i data-lucide="plus"></i>
+                <span class="hide-xs">Quick Add</span>
+              </button>
+              <div class="dropdown-menu hidden" id="quick-add-menu">
+                <button type="button" class="dropdown-item" data-quick-action="note"><i data-lucide="file-plus"></i> New Note</button>
+                <button type="button" class="dropdown-item" data-quick-action="task"><i data-lucide="check-circle"></i> Add Task</button>
+                <button type="button" class="dropdown-item" data-quick-action="event"><i data-lucide="calendar-plus"></i> Add Calendar Event</button>
+                <button type="button" class="dropdown-item" data-quick-action="attendance"><i data-lucide="user-check"></i> Log Attendance</button>
+              </div>
+            </div>
+
+            <button type="button" class="icon-btn theme-toggle-btn" aria-label="Toggle color theme" title="Switch light/dark mode">
+              <i data-lucide="moon" class="icon-moon"></i>
+              <i data-lucide="sun" class="icon-sun"></i>
+            </button>
+
+            <div class="dropdown-wrap">
+              <button type="button" class="icon-btn notif-btn" id="notif-btn" aria-label="Notifications">
+                <i data-lucide="bell"></i>
+                <span class="notif-dot" id="notif-dot"></span>
+              </button>
+              <div class="dropdown-menu notif-menu hidden" id="notif-menu">
+                <div class="dropdown-head">
+                  <strong>Notifications</strong>
+                  <button type="button" class="text-link" id="mark-notifs-read">Mark all read</button>
+                </div>
+                <div id="notif-list" class="notif-list"></div>
+              </div>
+            </div>
+
+            <button type="button" class="avatar-btn" data-nav="settings" title="Profile & Settings">
+              <span class="avatar-circle" id="topbar-avatar">AR</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Dynamic App Pages Container -->
+        <main class="app-content" id="app-content">
+          <!-- Page 1: Dashboard -->
+          <section class="app-page" id="page-dashboard"></section>
+          <!-- Page 2: My Workspace -->
+          <section class="app-page hidden" id="page-workspace"></section>
+          <!-- Page 3: My Notes -->
+          <section class="app-page hidden" id="page-notes"></section>
+          <!-- Page 4: Subjects -->
+          <section class="app-page hidden" id="page-subjects"></section>
+          <!-- Page 5: Tasks & Assignments -->
+          <section class="app-page hidden" id="page-tasks"></section>
+          <!-- Page 6: Timetable -->
+          <section class="app-page hidden" id="page-timetable"></section>
+          <!-- Page 7: Calendar -->
+          <section class="app-page hidden" id="page-calendar"></section>
+          <!-- Page 8: Attendance -->
+          <section class="app-page hidden" id="page-attendance"></section>
+          <!-- Page 9: Resources Library -->
+          <section class="app-page hidden" id="page-resources"></section>
+          <!-- Page 10: Events & Clubs -->
+          <section class="app-page hidden" id="page-events"></section>
+          <!-- Page 11: Focus Room -->
+          <section class="app-page hidden" id="page-focus"></section>
+          <!-- Page 12: Settings -->
+          <section class="app-page hidden" id="page-settings"></section>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       REUSABLE MODAL & TOAST SYSTEM
+       ========================================================= -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal</h3>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="Close modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+</body>
+</html>

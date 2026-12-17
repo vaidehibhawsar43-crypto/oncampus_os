@@ -1,0 +1,15 @@
+PREVIOUS YEAR QUESTION PAPER — CS301 DATA STRUCTURES (DEMO SAMPLE)
+Duration: 3 Hours | Max Marks: 100 | CampusOS Demo Archive
+
+SECTION A (Short Answer - 20 Marks)
+Q1. Compare time and space complexity of Merge Sort vs Quick Sort.
+Q2. Convert the infix expression (A + B) * (C - D) / E to postfix.
+Q3. Define AVL Tree balance factor and list four rotation cases.
+
+SECTION B (Long Answer - 40 Marks)
+Q4. Implement Dijkstra's shortest path algorithm and trace it on a 5-node weighted graph.
+Q5. Explain B-Trees and their role in database indexing.
+
+SECTION C (Problem Solving - 40 Marks)
+Q6. Design an O(n) algorithm to detect and remove a cycle in a singly linked list.
+Q7. Discuss dynamic programming memoization vs tabulation with the 0/1 Knapsack problem.
